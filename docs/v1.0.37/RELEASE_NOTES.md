@@ -1,253 +1,146 @@
-# Mappls iOS SDK 1.0.36
+# Mappls iOS SDK 1.0.37
 
-Documentation: [`docs/v1.0.36/README.md`](docs/v1.0.36/README.md)
+Documentation: [`docs/v1.0.37/README.md`](docs/v1.0.37/README.md)
 
-## Updated SDKs since v1.0.35
+## Updated SDKs since v1.0.36
 
-- **MapplsAPICore** 1.0.16 → 1.0.18
-- **MapplsAPIKit** 2.0.32 → 2.0.38
-- **MapplsAnnotationExtension** 1.0.1 → 1.0.3
-- **MapplsDirectionUI** 1.0.10 → 1.0.11
-- **MapplsDrivingRangePlugin** 1.0.2 → 1.0.3
-- **MapplsGeofenceUI** 1.0.1 → 1.0.4
-- **MapplsMap** 5.13.16 → 6.0.2
-- **MapplsNearbyUI** 1.0.1 → 1.0.3
-- **MapplsUIWidgets** 1.0.12 → 1.0.15
-- **RasterCatalouge** 1.0.1
+- **MapplsAPICore** 1.0.18 → 1.1.1
+- **MapplsAPIKit** 2.0.39 → 2.0.40
 
 ## Changelog
 
 ### MapplsAPICore
 
-#### 1.0.18 (23 Jul 2026)
+#### 1.1.1 (02 Dec, 2026)
 
-##### Changes
-- Improvements and Bug Fixes.
-
-#### 1.0.16 (02 Feb 2025)
-
-##### Changes
-- Improvements and Bug Fixes.
-
-#### 1.0.15 (17 Dec 2024)
-
-##### Changes
+##### Changed
 - Improvements.
 
-#### 1.0.14 (13 Nov 2024)
+#### 1.1.0 (25 Nov, 2026)
 
-##### Changes
+##### Fixed
+- **Crash and lost callbacks when several API requests run at the same time.** The shared managers for SDK URL configuration, license, OAuth, OAuth refresh and public key now protect their pending-callback list and in-progress flag with a lock. Each queued caller is completed exactly once, and a request started from inside a completion handler is no longer dropped.
+- **Duplicate completion when the cached SDK URL configuration has expired.** The request now waits for the refreshed configuration and completes once. Previously the caller received an "SDK configuration" error first and a second completion after the refresh finished.
+
+##### Changed
+- The shared managers' stored request task (for example `sessionDataTask`) is now `nil` once its request has finished, instead of holding the finished task.
+- The `MapplsAPICoreTests` target now uses an iOS deployment target of 15.0 so it builds with current Xcode. The framework's deployment target is unchanged.
+
+#### 1.0.19 (16 Oct, 2026)
+
+##### Added
+- Swift Package Manager distribution for the `MapplsAPICoreOnPremise` variant, published to its own distribution repository.
+
+##### Changed
+- Improvements and bug fixes.
+
+#### 1.0.18 (23 Jul, 2026)
+
+##### Added
+- CocoaPods release support for both the general `MapplsAPICore` pod and the `MapplsAPICoreOnPremise` pod through the release pipeline.
+
+##### Changed
+- Improvements and bug fixes.
+
+#### 1.0.17 (17 Jul, 2026)
+
+##### Added
+- Improvements and bug fixes.
+
+#### 1.0.16 (02 Feb, 2025)
+
+##### Added
+- Improvements and bug fixes.
+
+#### 1.0.15 (17 Dec, 2024)
+
+##### Added
+- Improvements
+
+#### 1.0.14 (13 Nov, 2024)
+
+##### Added
 - Added provision to set language in account manager to speak and visualize routing instructions.
 
-#### 1.0.13 (23 Oct 2024)
+#### 1.0.13 (23 Oct, 2024)
 
-##### Changes
+##### Added
 - Bitcode disabled to support Xcode 16.
 
-#### 1.0.12 (10 Oct 2024)
+#### 1.0.12 (10 Oct, 2024)
 
-##### Changes
+##### Added
 - Support added for Smart Trip Planning API.
 
-#### 1.0.11 (08 May 2024)
+#### 1.0.11 (08 May, 2024)
 
-##### Changes
-- Apple Privacy Manifest file added., - Some support issue resolved for MapplsUIWidget SDK.
+##### Added
+- Apple Privacy Manifest file added.
+- Some support issue resolved for MapplsUIWidget SDK.
 
-#### 1.0.10 (27 Oct 2023)
+#### 1.0.10 (27 Oct, 2023)
 
-##### Changes
-- Security Improvements.
+##### Changed
+- Security Improvements
 
-#### 1.0.9 (22 Sep 2023)
+#### 1.0.9 (22 Sep, 2023)
 
-##### Changes
+##### Changed
 - Bug fixes & Improvements.
 
-#### 1.0.8 (18 Aug 2023)
+#### 1.0.8 (18 Aug, 2023)
 
-##### Changes
+##### Changed
 - Bug fixes & Improvements.
 
-#### 1.0.7 (07 Jun 2023)
+#### 1.0.7 (07 Jun, 2023)
 
-##### Changes
+##### Changed
 - Bug fixes & Improvements.
 
-#### 1.0.6 (30 May 2023)
+#### 1.0.6 (30 May, 2023)
 
-##### Changes
+##### Changed
 - Domain of APIs changed.
 
-#### 1.0.5 (30 Jan 2023)
+##### Fixed
+- Bug fixes.
 
-##### Changes
+#### 1.0.5 (30 Jan, 2023)
+
+##### Changed
 - Error code opimization for initializing Map.
 
-#### 1.0.4 (09 Dec 2022)
+#### 1.0.4 (09 Dec, 2022)
 
-##### Changes
+##### Changed
 - A custom property `modelName` of extension `UIDevice` is made public.
 
-#### 1.0.3 (13 Oct 2022)
+#### 1.0.3 (13 Oct, 2022)
 
-##### Changes
-- Some performance improvements and optimization.
+##### Changed
+- Timeout interval is reduced for some of APIs to improve performance.
+- A new enum `MapplsRawInfoType` is added.
+
+#### 1.0.2 (23 Aug, 2022)
+
+##### Fixed
+- Fixed a crash while using `MapplsTokenAuthenticationAPISharedManager` in `MapplsLicenseInterceptor` class.
+
+#### 1.0.1 (17 Aug, 2022)
+
+##### Added
+- Introduced a property `isEnableLogging` In MapplsAccountManager
+- On the based of Who am i respose region is set in MapplsAccountManage.
+
+#### 1.0.0 (10 June, 2022)
+
+Initial version of `MapplsAPICore`.
 
 ### MapplsAPIKit
 
-#### 2.0.38 (25 Sep, 2026)
+#### 2.0.40 (2 Dec, 2026)
 
-##### Added
-- Added a `responseLanguage` option to `MapplsNearbyAtlasOptions`, `MapplsTextSearchAtlasOptions`, and `MapplsPOIAlongTheRouteOptions` to request the response in a specified language.
-- Added a `lang` property to the AutoSuggest (`MapplsAutoSuggestLocationResults`) and Nearby (`NearbyResult`) responses indicating the language of the returned results.
-- Added an `isKeyword` property to `MapplsPlaceExplanation`.
-##### Changed
-- Renamed the `searchType` request parameter to `global` in `MapplsAutoSearchAtlasOptions`, `MapplsNearbyAtlasOptions`, `MapplsAtlasGeocodeOptions`, and `MapplsReverseGeocodeOptions`.
-##### Removed
-- Removed the unused internal `AutoSuggestResult` struct.
-
-#### 2.0.30 (03 Feb, 2025)
-
-##### Added
-- Added Smart trip api.
-- Added a `MapplsDigiPinUtility` class to get digipin from coordinate and vice-versa. 
-- Added a page info, partner flag and filters in poi along the route.
-- Added `EntryCoordinates` in response of reverse geocode api.
-
-### MapplsAnnotationExtension
-
-#### 1.0.3 (23 Jul 2026)
-
-##### Changes
-- Updated Map SDK.
-
-#### 1.0.2 (25 Feb 2025)
-
-##### Changes
-- 'bitcode' disabled to support Xcode 15
-
-#### 1.0.1 (23 Jul 2024)
-
-##### Changes
-- Fixed issue of marker not adding using Mappls Pin.
-
-#### 1.0.0 (14 Jun 2022)
-
-##### Changes
-- Initial Mappls release.
-
-### MapplsDirectionUI
-
-#### 1.0.11 (07 Oct, 2026)
-
-##### Added
-- Added support for latest Mappls SDKs.
-
-### MapplsDrivingRangePlugin
-
-#### 1.0.3 (09 Oct, 2026)
-
-#### Changed
-
-- Added support for installation via Swift Package Manager.
-- Dependencies updated to the latest SDK versions.
-
-### MapplsGeofenceUI
-
-#### 1.0.4 (08 Oct, 2026)
-
-##### Changed
-- Updated to the latest dependencies.
-
-#### 1.0.3 (24 Dec, 2026)
-
-##### Changed
-- Added a delegate method to stop dragging.
-
-#### 1.0.2 (25 Feb, 2022)
-
-##### Changed
-- 'bitcode' disabled to support Xcode 15. |
-
-### MapplsMap
-
-#### 6.0.2 (23 July 2026)
-
-##### Changes
-- Bug fixes and improvementes.
-
-#### 6.0.1 (17 July 2026)
-
-##### Changes
-- Bug fixes and improvementes
-
-#### 6.0.0 (06 Jun 2025)
-
-##### Changes
-- Updated minimum iOS deployment target to 13.0
-- Authentication and authorization mechanisms have been revised.
-
-### MapplsNearbyUI
-
-#### 1.0.3 (07 Oct, 2026)
-
-##### Changed
-- Updated dependencies and build configuration for the legacy auth distribution.
-
-#### 1.0.2 (25 Feb, 2025)
-
-##### Changed
-- 'bitcode' disabled to support Xcode 15.
-
-### MapplsUIWidgets
-
-#### 1.0.15 (06 Oct, 2026)
-
-##### Changed
-- Updated the release pipeline and build scripts for the MapplsUIWidgets SDK.
-
-#### 1.0.14 (06 Oct, 2026)
-
-##### Changed
-- Restructured the project by flattening the directory layout and migrating dependency management from CocoaPods/Carthage to Swift Package Manager.
-
-#### 1.0.13 (06 Apr, 2026)
-
-##### Added
-- Added venue highlight feature along with a sample.
-- Added a delegate method to modify the request of autosuggest and text search.
-
-##### Removed
-- Removed the `hyperLocal` and `zoom` parameters from the request.
-
-#### 1.0.9 (24 Oct, 2024)
-
-##### Added
-- Bitcode disabled to support Xcode 16.
-
-##### Changed
-- Property 'attributions' of 'MapplsAutocompleteFilter' set to true by default.
-- In PlacePicker on Autosuggest logic is improved to set name of place.
-
-### RasterCatalouge
-
-#### 1.0.1 (09 Oct, 2026)
-
-##### Added
-
-- Support for Mappls Authorization 2.0 (OAuth based authentication).
-
-##### Changed
-
-- Re-structured the project and added Swift Package Manager (SPM) support.
-- Updated dependencies:
-  - `MapplsAPICore` to `2.1.4`
-  - `MapplsAPIKit` to `3.0.8`
-  - `MapplsMap` to `6.1.5`
-
-#### 0.1.0 (15 Jul, 2022)
-
-##### Changed
-
-- Initial Mappls release.
+##### Fixed
+- **Crash when parsing directions responses with missing or malformed lane data.** `Intersection` and `Lane` no longer force-cast or force-unwrap the lane `valid` and `indications` fields. A lane with a missing `valid` flag is treated as not usable, and a lane with missing, empty or unrecognized `indications` now has an empty `LaneIndication` instead of crashing.
+- `Intersection.usableApproachLanes` is now built from the parsed lanes in a single step instead of by incremental mutation. Its value is unchanged for valid responses.
