@@ -1,4 +1,11 @@
 # Changes to the MapplsAPIKit SDK for iOS
+
+## 2.0.40 - 2 Dec, 2026
+
+### Fixed
+- **Crash when parsing directions responses with missing or malformed lane data.** `Intersection` and `Lane` no longer force-cast or force-unwrap the lane `valid` and `indications` fields. A lane with a missing `valid` flag is treated as not usable, and a lane with missing, empty or unrecognized `indications` now has an empty `LaneIndication` instead of crashing.
+- `Intersection.usableApproachLanes` is now built from the parsed lanes in a single step instead of by incremental mutation. Its value is unchanged for valid responses.
+
 ## 2.0.39 - 19 Oct, 2026
 
 ### Added
