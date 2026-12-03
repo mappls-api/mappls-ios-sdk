@@ -138,7 +138,7 @@ class MapRouteViewController: UIViewController {
 //        annotation.coordinate = tappedCoordinate
 //        mapView.addAnnotation(annotation)
 
-        trackingPlugin.update(with: tappedCoordinate, duration: config.speedInMillis)
+        trackingPlugin.update(with: tappedCoordinate, duration: 2000)
  
         
         lastKnowLocation = tappedCoordinate
@@ -219,7 +219,7 @@ class MapRouteViewController: UIViewController {
         }
         if coordinates.indices.contains(currentIndex) {
             let coordinate = coordinates [currentIndex]
-            trackingPlugin.update(with: coordinate, duration: config.speedInMillis)
+            trackingPlugin.update(with: coordinate, duration: 2000)
             currentIndex = currentIndex + 4
         }
         perform(#selector(startNavigation), with: nil , afterDelay: 2)
@@ -299,9 +299,8 @@ extension MapRouteViewController: MapplsMapViewDelegate {
             var annotationView = mapView.dequeueReusableAnnotationView(withIdentifier: reuseIdentifier)
             if annotationView != nil {
                 return annotationView
-            } else {
-                annotationView = RotatableAnnotationView(reuseIdentifier: reuseIdentifier, image: config.markerImage!)
-                return annotationView
+            } else {                
+                return nil
             }
            
             

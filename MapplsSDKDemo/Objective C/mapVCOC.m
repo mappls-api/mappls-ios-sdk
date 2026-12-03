@@ -12,7 +12,7 @@
 #import "CustomAnnotationModels.h"
 #import "CustomInfoWindowView.h"
 
-@import MapplsFeedbackUIKit;
+
 
 
 #define CASE(str)                       if ([__s__ isEqualToString:(str)])

@@ -1,5 +1,5 @@
 {
-  "originHash" : "9de36f2c2f69b51760465ef936468ebb18e69af6d2cd69c2e360cc126fe5bd53",
+  "originHash" : "f051ae05c18ff2d9faf569e1d99ff778ac406cba7204b09c1db93be6f5f224b1",
   "pins" : [
     {
       "identity" : "fittedsheets",
@@ -87,8 +87,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MapmyIndia/mappls-api-core-distribution.git",
       "state" : {
-        "revision" : "939eae99c3ce399cc220825b001220b32eeec9ce",
-        "version" : "1.0.18"
+        "revision" : "7969a0e6de6245b4c23a843a4739e8be6404d6cd",
+        "version" : "1.1.1"
       }
     },
     {
@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MapmyIndia/mappls-api-kit-distribution.git",
       "state" : {
-        "revision" : "7bf341ae6f9bb73ae7df818050c5a200c30948a5",
-        "version" : "2.0.38"
+        "revision" : "5406fa8b2b769c0e6f0ce6a1c99132f85ae5e30d",
+        "version" : "2.0.40"
       }
     },
     {
@@ -105,8 +105,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MapmyIndia/mappls-direction-ui-ios-distribution.git",
       "state" : {
-        "revision" : "4f6540cece18430be0c2c1901c64d023cc25c703",
-        "version" : "1.0.11"
+        "revision" : "3e6545a68cc6971d7f0f401fb4e693b126ea83ae",
+        "version" : "1.0.12"
+      }
+    },
+    {
+      "identity" : "mappls-driving-range-plugin",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MapmyIndia/mappls-driving-range-plugin.git",
+      "state" : {
+        "revision" : "6edc052297a7c2d6e2891d13dcff72ef077f3214",
+        "version" : "1.0.3"
       }
     },
     {
@@ -114,8 +123,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MapmyIndia/mappls-feedback-kit-ios-distribution.git",
       "state" : {
-        "revision" : "c0b8a47cec2b462feea7ecf41cbd2fd4301593e0",
-        "version" : "2.0.0"
+        "revision" : "50f39171ecdaa8db99fabe04f8a1742a5d62a82f",
+        "version" : "2.0.1"
       }
     },
     {
@@ -123,8 +132,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MapmyIndia/mappls-feedback-ui-kit-ios-distribution.git",
       "state" : {
-        "revision" : "9788f93caa2795b5af79acbf4711191928cca275",
-        "version" : "2.0.0"
+        "revision" : "93a5f1eddbe240dd8ba806627d0d6b087d8aa7d2",
+        "version" : "2.0.1"
+      }
+    },
+    {
+      "identity" : "mappls-geoanalytics-ios-distribution",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MapmyIndia/mappls-geoanalytics-ios-distribution.git",
+      "state" : {
+        "revision" : "3ea2f7d67c054750a333ad7a769a3f9a79d8dd8c",
+        "version" : "1.0.2"
       }
     },
     {
@@ -132,8 +150,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MapmyIndia/mappls-geofence-ui-ios-distribution.git",
       "state" : {
-        "revision" : "d8f17a38ba6f62ef68ae6c6b0756b0407b3015c4",
-        "version" : "1.0.6"
+        "revision" : "f6b065d194fd4983ca08542d0b7b1f2ab110070d",
+        "version" : "1.0.7"
       }
     },
     {
@@ -141,8 +159,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MapmyIndia/mappls-lms-distribution.git",
       "state" : {
-        "revision" : "8351072fac4c0f2e8b4236aa8575720b4a66a7c2",
-        "version" : "1.0.8"
+        "revision" : "07400e26b65ae4136c80d1ef08d40e004f40af74",
+        "version" : "1.0.9"
       }
     },
     {
@@ -159,8 +177,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MapmyIndia/mappls-nearby-ui-ios-distribution.git",
       "state" : {
-        "revision" : "aad1b15eac7397ec196521a190215f4f0a6dbbe1",
-        "version" : "1.0.3"
+        "revision" : "a7de064a7dcfcf99ff3c208a7504ed7fa8963f16",
+        "version" : "1.0.4"
+      }
+    },
+    {
+      "identity" : "mappls-raster-catalogue-distribution",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MapmyIndia/mappls-raster-catalogue-distribution.git",
+      "state" : {
+        "revision" : "b201b55a84744640abd556f21e8bdc1ee7bab864",
+        "version" : "1.0.2"
       }
     },
     {
@@ -168,8 +195,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MapmyIndia/mappls-ui-widget-ios-distribution.git",
       "state" : {
-        "revision" : "a946658b0852c4bc795bda5e63ebb43f2051f237",
-        "version" : "1.0.15"
+        "revision" : "d9ab7982cc5744a307f24e3e1150d505cdf6a89d",
+        "version" : "1.0.16"
+      }
+    },
+    {
+      "identity" : "mappls-utils-ios-distribution",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MapmyIndia/mappls-utils-ios-distribution.git",
+      "state" : {
+        "revision" : "7fc6a8aceeb04f24d77d93fb5f2e34aaa49e3224",
+        "version" : "1.0.2"
       }
     }
   ],
