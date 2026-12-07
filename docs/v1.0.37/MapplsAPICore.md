@@ -18,7 +18,7 @@ Mappls's Keys can be get from [here](http://about.mappls.com/api/signup) which i
 This library is available through `CocoaPods`. To install, simply add the following line to your `podfile`:
 
 ```ruby
-pod 'MapplsAPICore', '1.1.1'
+pod 'MapplsAPICore', '1.1.0'
 ```
 
 > For on-premise deployments, use the [`MapplsAPICoreOnPremise`](MapplsAPICoreOnPremise.md) pod instead.
