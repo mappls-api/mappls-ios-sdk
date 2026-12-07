@@ -25,7 +25,7 @@ Our APIs, SDKs, and live updating map data available for [200+ countries & terri
 This library is available through `CocoaPods`. Add the following line to your `Podfile`:
 
 ```ruby
-pod 'MapplsAPIKit', '2.0.40'
+pod 'MapplsAPIKit', '2.0.39'
 ```
 
 Then run `pod repo update && pod install` and open the resulting Xcode workspace.
