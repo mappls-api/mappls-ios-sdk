@@ -14,24 +14,77 @@ If you don’t want to implement own logic and use sample from Mappls Jump to Sa
 
 | Version | Dated | Description |
 | :------ | :---- | :---------- |
-| `3.0.0 `| 10 Feb 2025 | - Authentication and authorization mechanisms have been revised.|
-| --- | --- | --- |
-| `2.0.0` | 14 Nov, 2024 | - UI screen is changed. - URL property for icon is used to show icon for Report Categories. |
+| `3.0.2` | 15 Oct, 2026 | Minimum iOS version is lowered to 13.0. Built against `MapplsFeedbackKit` `3.0.2` and `MapplsAPICore` `2.1.5`. |
+| `3.0.1` | 15 Oct, 2026 | Distributed as an XCFramework through Swift Package Manager. Minimum iOS version is 15.0. Built against `MapplsFeedbackKit` `3.0.1` and `MapplsAPICore` `2.1.5`. |
+| `3.0.0` | 09 Feb, 2025 | Authentication and authorization mechanisms have been revised. |
+| `2.0.0` | 14 Nov, 2024 | UI screen is changed. URL property for icon is used to show icon for Report Categories. |
+| `1.0.4` | 23 Sep, 2024 | Options is added to `Push` or `Present` feedback controller. |
+| `1.0.3` | 20 Jun, 2024 | Theme support is added. |
+| `1.0.2` | 23 Sep, 2022 | Added a Bool property `isShowStepProgress` to hide stepProgress. |
+| `1.0.1` | 14 Sep, 2022 | Bug fixes. |
+| `1.0.0` | 22 June, 2022 | Initial release. |
+
+For the full list of changes see [CHANGELOG](CHANGELOG.md).
+
+## [Requirements](#Requirements)
+
+- iOS 13.0+
+- Xcode 26.2+
+- Swift 5.9+
+
+## [Dependencies](#Dependencies)
+
+| Dependency | Version | Description |
+| :--------- | :------ | :---------- |
+| [MapplsFeedbackKit](https://github.com/mappls-api/mappls-feedback-kit-ios-distribution) | `3.0.2` (up to next major) | Feedback API SDK used by this UI kit to fetch report categories and submit feedback. |
+| [MapplsAPICore](https://github.com/mappls-api/mappls-api-core-ios-distribution) | `2.1.5` (up to next major) | Handles authentication and authorization for all Mappls SDKs. |
+
+These dependencies are not bundled inside `MapplsFeedbackUIKit`. Add all three packages to your app target. It is required to set Mappls keys through `MapplsAPICore` before using this SDK.
 
 ## [Installation](#Installation)
 
-To add a package dependency to your Xcode project, select File > Swift Packages > Add Package Dependency and enter its repository URL 
+### [Swift Package Manager](#Swift-Package-Manager)
 
+`MapplsFeedbackUIKit` is distributed as an XCFramework through Swift Package Manager.
+
+#### Using Xcode
+
+1. In Xcode, select **File > Add Package Dependencies...**
+1. Enter the repository URL:
+
+    ```
+    https://github.com/mappls-api/mappls-feedback-ui-kit-ios-distribution.git
+    ```
+
+
+See [Adding Package Dependencies to Your App](https://developer.apple.com/documentation/xcode/adding-package-dependencies-to-your-app) for more details.
+
+#### Using Package.swift
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/mappls-api/mappls-feedback-ui-kit-ios-distribution.git", from: "3.0.2"),
+    .package(url: "https://github.com/mappls-api/mappls-feedback-kit-ios-distribution.git", from: "3.0.2"),
+    .package(url: "https://github.com/mappls-api/mappls-api-core-ios-distribution.git", from: "2.1.5")
+],
+targets: [
+    .target(
+        name: "YourApp",
+        dependencies: [
+            .product(name: "MapplsFeedbackUIKit", package: "mappls-feedback-ui-kit-ios-distribution"),
+            .product(name: "MapplsFeedbackKit", package: "mappls-feedback-kit-ios-distribution"),
+            .product(name: "MapplsAPICore", package: "mappls-api-core-ios-distribution")
+        ]
+    )
+]
 ```
-  https://github.com/mappls-api/mappls-feedback-uikit-ios-distribution.git
+
+#### Import
+
+```swift
+import MapplsAPICore
+import MapplsFeedbackUIKit
 ```
-
-See [Adding Package Dependencies to Your App](https://developer.apple.com/documentation/xcode/adding-package-dependencies-to-your-app).
-
-### [Authorization](#Authorization)
-
-#### [MapplsAPICore](#MapplsAPICore)
-It is required to set Mappls keys to use any MAPPL's SDK. Please refer the documenatation [here](MapplsAPICore.md)
 
 ## [Usage](#Usage)
 

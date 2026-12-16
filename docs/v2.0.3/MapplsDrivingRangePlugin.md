@@ -19,33 +19,37 @@ The plugin offers the following basic functionalities:
 **Step 1:-**
 ## [Installation](#Installation)
 
-To add a package dependency to your Xcode project, select File > Swift Packages > Add Package Dependency and enter its repository URL 
+This plugin can be installed using Swift Package Manager.
+
+To add a package dependency to your Xcode project, select File > Swift Packages > Add Package Dependency and enter the repository URL below. See [Adding Package Dependencies to Your App](https://developer.apple.com/documentation/xcode/adding-package-dependencies-to-your-app).
 
 ```
-  https://github.com/mappls-api/mappls-drivingrange-plugin-ios-distribution.git
+https://github.com/mappls-api/mappls-driving-range-plugin-ios-distribution.git
 ```
-
-See [Adding Package Dependencies to Your App](https://developer.apple.com/documentation/xcode/adding-package-dependencies-to-your-app).
 
 ### [Version History](#Version-History)
 
 | Version | Dated         | Description |
 |:--------|:--------------|:------------|
-| `2.0.0`| 10 Jun 2025 | - Updated minimum iOS deployment target to 13.0 <br> - Authentication and authorization mechanisms have been revised. |
-| --- | --- | --- |
+| `2.0.4` | 16 Dec 2026 | - Minor improvements. <br> - Compiled with Xcode 26.2. |
+| `2.0.2` | 21 Oct 2026 | - Updated dependencies to the latest SDK. |
+| `2.0.1` | 09 Oct 2026 | - Updated dependencies to the latest SDK. |
+| `2.0.0` | 10 Jun 2025 | - Updated minimum iOS deployment target to 13.0 <br> - Authentication and authorization mechanisms have been revised. |
 | `1.0.2` | 29 Jun, 2023 | API wrappers are moved to MapplsAPIKit and so minimum dependency changed. |
 | `1.0.1` | 08 Jul, 2022 | Issue fixed where SDK was not compatible to Xcode 13+. `MapplsDrivingRangePlugin` is renamed to `MapplsDrivingRange` and Protocol class `MapplsDrivingRangePluginDelegate` is renamed to `MapplsDrivingRangeDelegate`. |
 | `1.0.0` | 14 Jun, 2022 | Initial MAPPLS release. |
 
-
 #### [Dependencies](#Dependencies)
 
-This library depends upon several Mappls's own libraries. All dependent libraries will be automatically installed using CocoaPods.
+This library depends upon several of Mappls's own libraries. All dependent libraries will be automatically resolved by Swift Package Manager.
 
-Below are list of dependcies which are required to run this SDK:
+Below is the list of dependencies which are required to run this SDK:
 
-- [MapplsAPIKit](MapplsAPIKit.md)
-- [MapplsMap](MapplsMap.md)
+| Dependency | Version | Repository |
+|:-----------|:--------|:-----------|
+| MapplsAPICore | `2.1.6` | [mappls-api-core-ios-distribution](https://github.com/mappls-api/mappls-api-core-ios-distribution.git) |
+| MapplsAPIKit | `3.0.10` | [mappls-api-kit-ios-distribution](https://github.com/mappls-api/mappls-api-kit-ios-distribution.git) |
+| MapplsMap | `7.0.1` | [mappls-map-ios-distribution](https://github.com/mappls-api/mappls-map-ios-distribution.git) |
 
 ### [Authorization](#Authorization)
 
