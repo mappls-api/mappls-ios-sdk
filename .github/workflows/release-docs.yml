@@ -14,7 +14,8 @@ name: Release SDK Docs
 #
 # Trigger: manual only. Actions tab -> "Release SDK Docs" -> Run workflow.
 # Pushes and schedules do NOT start this pipeline. It only runs when started
-# on the auth-legacy branch, and only commits/tags/pushes auth-legacy.
+# on the main or auth-legacy branch (pick it in "Use workflow from"), and only
+# commits/tags/pushes that same branch.
 #
 # auto mode: if any SDK has a newer SPM release than the current docs, step 1
 # creates a new docs/vX.Y.Z folder (patch bump), step 2 fills its changelogs,
@@ -47,18 +48,27 @@ on:
 permissions:
   contents: write        # push commits/tags and create releases
 
-# Only this branch is updated, tagged and released.
+# Only the branch the run was started on (main or auth-legacy) is updated,
+# tagged and released.
 env:
-  TARGET_BRANCH: auth-legacy
+  TARGET_BRANCH: ${{ github.ref_name }}
   # The scripts live in a PRIVATE repo so they aren't visible in this public
   # repo. Each job checks it out into ./scripts at run time. Requires a repo
   # secret SCRIPTS_REPO_TOKEN (fine-grained PAT with Contents:Read on this repo).
   SCRIPTS_REPO: mappls-api/sdk-docs-scripts
-  SCRIPTS_REF: main
+  # Each SDK line needs its own scripts branch, because they track different
+  # distribution repos:
+  #   main         -> Auth 2.0 docs (v2.x.x), repos in the mappls-api org
+  #                   -> scripts branch "auth2-docs-scripts"
+  #   auth-legacy  -> OAuth 2.0 docs (v1.x.x), repos in the MapmyIndia org
+  #                   -> scripts branch "main"
+  # Running the scripts' "main" branch against v2 docs would rewrite them with
+  # legacy module READMEs, so do not point both branches at the same ref.
+  SCRIPTS_REF: ${{ github.ref_name == 'main' && 'auth2-docs-scripts' || 'main' }}
 
 # Don't let overlapping runs race on the branch's commits/tags.
 concurrency:
-  group: release-docs-auth-legacy
+  group: release-docs-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
@@ -67,10 +77,10 @@ jobs:
   # ------------------------------------------------------------------------ #
   update-docs:
     name: "1. Update documents"
-    # Only run when started on auth-legacy (pick it in the "Use workflow
-    # from" dropdown). On any other branch this job, and so jobs 2 and 3,
-    # are skipped.
-    if: github.ref == 'refs/heads/auth-legacy'
+    # Only run when started on main or auth-legacy (pick it in the "Use
+    # workflow from" dropdown). On any other branch this job, and so jobs 2
+    # and 3, are skipped.
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/auth-legacy'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:

@@ -7,17 +7,26 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		354B6E4B30D27CB300B400B6 /* MapplsFeedbackUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E4A30D27CB300B400B6 /* MapplsFeedbackUIKit */; };
+		354B6E4E30D27CBD00B400B6 /* MapplsFeedbackKit in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E4D30D27CBD00B400B6 /* MapplsFeedbackKit */; };
+		354B6E5130D27CD300B400B6 /* MapplsGeofenceUI in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E5030D27CD300B400B6 /* MapplsGeofenceUI */; };
+		354B6E5430D27D0500B400B6 /* MapplsUIWidgets in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E5330D27D0500B400B6 /* MapplsUIWidgets */; };
+		354B6E5730D27D7300B400B6 /* MapplsMap in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E5630D27D7300B400B6 /* MapplsMap */; };
+		354B6E5D30D27DAB00B400B6 /* MapplsGeoanalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E5C30D27DAB00B400B6 /* MapplsGeoanalytics */; };
+		354B6E6330D27E6F00B400B6 /* MapplsAPICore in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E6230D27E6F00B400B6 /* MapplsAPICore */; };
+		354B6E6630D27E8000B400B6 /* MapplsAPIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E6530D27E8000B400B6 /* MapplsAPIKit */; };
+		354B6E6930D27EA600B400B6 /* FittedSheets in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E6830D27EA600B400B6 /* FittedSheets */; };
+		354B6E6C30D27EC100B400B6 /* MapplsLMS in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E6B30D27EC100B400B6 /* MapplsLMS */; };
+		354B6E9130D28A6D00B400B6 /* MapplsDrivingRangePlugin in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6E9030D28A6D00B400B6 /* MapplsDrivingRangePlugin */; };
+		354B6EA930D296CA00B400B6 /* MapplsRasterCatalogue in Frameworks */ = {isa = PBXBuildFile; productRef = 354B6EA830D296CA00B400B6 /* MapplsRasterCatalogue */; };
 		35ACC7DE2DF9B2C8006B9710 /* MapplsMap in Frameworks */ = {isa = PBXBuildFile; productRef = 35ACC7DD2DF9B2C8006B9710 /* MapplsMap */; };
 		35ACC7E12DF9B2D2006B9710 /* MapplsFeedbackUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 35ACC7E02DF9B2D2006B9710 /* MapplsFeedbackUIKit */; };
 		35ACC7E42DF9B2E4006B9710 /* MapplsDirectionUI in Frameworks */ = {isa = PBXBuildFile; productRef = 35ACC7E32DF9B2E4006B9710 /* MapplsDirectionUI */; };
 		35ACC7E72DF9B2F0006B9710 /* MapplsNearbyUI in Frameworks */ = {isa = PBXBuildFile; productRef = 35ACC7E62DF9B2F0006B9710 /* MapplsNearbyUI */; };
 		35ACC7EA2DF9B356006B9710 /* MapplsGeofenceUI in Frameworks */ = {isa = PBXBuildFile; productRef = 35ACC7E92DF9B356006B9710 /* MapplsGeofenceUI */; };
-		35ACC7ED2DF9B377006B9710 /* MapplsRasterCatalogue in Frameworks */ = {isa = PBXBuildFile; productRef = 35ACC7EC2DF9B377006B9710 /* MapplsRasterCatalogue */; };
 		35ACC7F02DF9B393006B9710 /* MapplsGeoanalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 35ACC7EF2DF9B393006B9710 /* MapplsGeoanalytics */; };
-		35ACC7F32DF9B3B3006B9710 /* MapplsDrivingRangePlugin in Frameworks */ = {isa = PBXBuildFile; productRef = 35ACC7F22DF9B3B3006B9710 /* MapplsDrivingRangePlugin */; };
 		47F09EB52D5E0733006FF04A /* CommonSearchBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F09EB42D5E0733006FF04A /* CommonSearchBarView.swift */; };
 		47F09EB72D5E0FD1006FF04A /* UIViewController+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F09EB62D5E0FD1006FF04A /* UIViewController+Extension.swift */; };
-		50E8BD0971CF06B3E743FE14 /* Pods_MapplsSDKDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 75F3D9B7E408C25C52C51AA1 /* Pods_MapplsSDKDemo.framework */; };
 		99853DCC2D5F07D900B12F29 /* Roboto-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 99853DCB2D5F07D900B12F29 /* Roboto-Regular.ttf */; };
 		CC0E5A562D30ED90005C32B6 /* CameraViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0E5A552D30ED90005C32B6 /* CameraViewController.swift */; };
 		CC0E5A582D30FB0F005C32B6 /* LocationOptionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0E5A572D30FB0F005C32B6 /* LocationOptionViewController.swift */; };
@@ -152,9 +161,6 @@
 /* Begin PBXFileReference section */
 		47F09EB42D5E0733006FF04A /* CommonSearchBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonSearchBarView.swift; sourceTree = "<group>"; };
 		47F09EB62D5E0FD1006FF04A /* UIViewController+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Extension.swift"; sourceTree = "<group>"; };
-		67B92E465D72DC67822E0702 /* Pods-MapplsSDKDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MapplsSDKDemo.release.xcconfig"; path = "Target Support Files/Pods-MapplsSDKDemo/Pods-MapplsSDKDemo.release.xcconfig"; sourceTree = "<group>"; };
-		75F3D9B7E408C25C52C51AA1 /* Pods_MapplsSDKDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MapplsSDKDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		94B8AB65B3C1E0FA61FBB71F /* Pods-MapplsSDKDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MapplsSDKDemo.debug.xcconfig"; path = "Target Support Files/Pods-MapplsSDKDemo/Pods-MapplsSDKDemo.debug.xcconfig"; sourceTree = "<group>"; };
 		99853DCB2D5F07D900B12F29 /* Roboto-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Regular.ttf"; sourceTree = "<group>"; };
 		CC0E5A552D30ED90005C32B6 /* CameraViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraViewController.swift; sourceTree = "<group>"; };
 		CC0E5A572D30FB0F005C32B6 /* LocationOptionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationOptionViewController.swift; sourceTree = "<group>"; };
@@ -280,37 +286,35 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				354B6EA930D296CA00B400B6 /* MapplsRasterCatalogue in Frameworks */,
 				35ACC7E72DF9B2F0006B9710 /* MapplsNearbyUI in Frameworks */,
 				35ACC7E12DF9B2D2006B9710 /* MapplsFeedbackUIKit in Frameworks */,
+				354B6E5D30D27DAB00B400B6 /* MapplsGeoanalytics in Frameworks */,
 				35ACC7F02DF9B393006B9710 /* MapplsGeoanalytics in Frameworks */,
+				354B6E5130D27CD300B400B6 /* MapplsGeofenceUI in Frameworks */,
+				354B6E4B30D27CB300B400B6 /* MapplsFeedbackUIKit in Frameworks */,
 				35ACC7E42DF9B2E4006B9710 /* MapplsDirectionUI in Frameworks */,
-				35ACC7F32DF9B3B3006B9710 /* MapplsDrivingRangePlugin in Frameworks */,
-				35ACC7ED2DF9B377006B9710 /* MapplsRasterCatalogue in Frameworks */,
+				354B6E6C30D27EC100B400B6 /* MapplsLMS in Frameworks */,
+				354B6E6630D27E8000B400B6 /* MapplsAPIKit in Frameworks */,
+				354B6E6930D27EA600B400B6 /* FittedSheets in Frameworks */,
+				354B6E5430D27D0500B400B6 /* MapplsUIWidgets in Frameworks */,
+				354B6E9130D28A6D00B400B6 /* MapplsDrivingRangePlugin in Frameworks */,
+				354B6E4E30D27CBD00B400B6 /* MapplsFeedbackKit in Frameworks */,
 				35ACC7EA2DF9B356006B9710 /* MapplsGeofenceUI in Frameworks */,
+				354B6E6330D27E6F00B400B6 /* MapplsAPICore in Frameworks */,
+				354B6E5730D27D7300B400B6 /* MapplsMap in Frameworks */,
 				35ACC7DE2DF9B2C8006B9710 /* MapplsMap in Frameworks */,
-				50E8BD0971CF06B3E743FE14 /* Pods_MapplsSDKDemo.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0F3473A526E90D2A5FE5D1F1 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				94B8AB65B3C1E0FA61FBB71F /* Pods-MapplsSDKDemo.debug.xcconfig */,
-				67B92E465D72DC67822E0702 /* Pods-MapplsSDKDemo.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		CC64C4492D2CF15D001BE9CA = {
 			isa = PBXGroup;
 			children = (
 				CC64C4542D2CF15D001BE9CA /* MapplsSDKDemo */,
 				CC64C4532D2CF15D001BE9CA /* Products */,
-				F7D82EF69279D60268649249 /* Frameworks */,
-				0F3473A526E90D2A5FE5D1F1 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -504,14 +508,6 @@
 			path = Network;
 			sourceTree = "<group>";
 		};
-		F7D82EF69279D60268649249 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				75F3D9B7E408C25C52C51AA1 /* Pods_MapplsSDKDemo.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -519,12 +515,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = CC64C4662D2CF15E001BE9CA /* Build configuration list for PBXNativeTarget "MapplsSDKDemo" */;
 			buildPhases = (
-				2F7BF11631AC33A458A64F44 /* [CP] Check Pods Manifest.lock */,
 				CC64C44E2D2CF15D001BE9CA /* Sources */,
 				CC64C44F2D2CF15D001BE9CA /* Frameworks */,
 				CC64C4502D2CF15D001BE9CA /* Resources */,
 				CC0E5A682D312048005C32B6 /* Embed Frameworks */,
-				34E30A3DCD5B6E776606AF7B /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -560,14 +554,20 @@
 			);
 			mainGroup = CC64C4492D2CF15D001BE9CA;
 			packageReferences = (
-				35ACC7DC2DF9B2C8006B9710 /* XCRemoteSwiftPackageReference "mappls-map-ios-distribution" */,
-				35ACC7DF2DF9B2D2006B9710 /* XCRemoteSwiftPackageReference "mappls-feedback-uikit-ios-distribution" */,
 				35ACC7E22DF9B2E4006B9710 /* XCRemoteSwiftPackageReference "mappls-direction-ui-ios-distribution" */,
 				35ACC7E52DF9B2F0006B9710 /* XCRemoteSwiftPackageReference "mappls-nearby-ui-ios-distribution" */,
-				35ACC7E82DF9B356006B9710 /* XCRemoteSwiftPackageReference "mappls-geofence-ui-ios-distribution" */,
-				35ACC7EB2DF9B377006B9710 /* XCRemoteSwiftPackageReference "mappls-raster-catalogue-ios-distribution" */,
-				35ACC7EE2DF9B393006B9710 /* XCRemoteSwiftPackageReference "mappls-geoanalytics-ios-distribution" */,
-				35ACC7F12DF9B3B3006B9710 /* XCRemoteSwiftPackageReference "mappls-drivingrange-plugin-ios-distribution" */,
+				354B6E4930D27CB300B400B6 /* XCRemoteSwiftPackageReference "mappls-feedback-ui-kit-ios-distribution" */,
+				354B6E4C30D27CBD00B400B6 /* XCRemoteSwiftPackageReference "mappls-feedback-kit-ios-distribution" */,
+				354B6E4F30D27CD300B400B6 /* XCRemoteSwiftPackageReference "mappls-geofence-ui-ios-distribution" */,
+				354B6E5230D27D0500B400B6 /* XCRemoteSwiftPackageReference "mappls-ui-widget-ios-distribution" */,
+				354B6E5530D27D7300B400B6 /* XCRemoteSwiftPackageReference "mappls-map-ios-distribution" */,
+				354B6E5B30D27DAB00B400B6 /* XCRemoteSwiftPackageReference "mappls-geoanalytics-ios-distribution" */,
+				354B6E6130D27E6F00B400B6 /* XCRemoteSwiftPackageReference "mappls-api-core-ios-distribution" */,
+				354B6E6430D27E8000B400B6 /* XCRemoteSwiftPackageReference "mappls-api-kit-ios-distribution" */,
+				354B6E6730D27EA600B400B6 /* XCRemoteSwiftPackageReference "FittedSheets" */,
+				354B6E6A30D27EC100B400B6 /* XCRemoteSwiftPackageReference "mappls-lms-ios-distribution" */,
+				354B6E8F30D28A6D00B400B6 /* XCRemoteSwiftPackageReference "mappls-driving-range-plugin-ios-distribution" */,
+				354B6EA730D296CA00B400B6 /* XCRemoteSwiftPackageReference "mappls-raster-catalogue-ios-distribution" */,
 			);
 			productRefGroup = CC64C4532D2CF15D001BE9CA /* Products */;
 			projectDirPath = "";
@@ -609,52 +609,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		2F7BF11631AC33A458A64F44 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-MapplsSDKDemo-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		34E30A3DCD5B6E776606AF7B /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MapplsSDKDemo/Pods-MapplsSDKDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MapplsSDKDemo/Pods-MapplsSDKDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MapplsSDKDemo/Pods-MapplsSDKDemo-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		CC64C44E2D2CF15D001BE9CA /* Sources */ = {
@@ -898,7 +852,6 @@
 		};
 		CC64C4672D2CF15E001BE9CA /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 94B8AB65B3C1E0FA61FBB71F /* Pods-MapplsSDKDemo.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -932,7 +885,6 @@
 		};
 		CC64C4682D2CF15E001BE9CA /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 67B92E465D72DC67822E0702 /* Pods-MapplsSDKDemo.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -988,12 +940,108 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		35ACC7DC2DF9B2C8006B9710 /* XCRemoteSwiftPackageReference "mappls-map-ios-distribution" */ = {
+		354B6E4930D27CB300B400B6 /* XCRemoteSwiftPackageReference "mappls-feedback-ui-kit-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-feedback-ui-kit-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.2;
+			};
+		};
+		354B6E4C30D27CBD00B400B6 /* XCRemoteSwiftPackageReference "mappls-feedback-kit-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-feedback-kit-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.2;
+			};
+		};
+		354B6E4F30D27CD300B400B6 /* XCRemoteSwiftPackageReference "mappls-geofence-ui-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-geofence-ui-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.1;
+			};
+		};
+		354B6E5230D27D0500B400B6 /* XCRemoteSwiftPackageReference "mappls-ui-widget-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-ui-widget-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.3;
+			};
+		};
+		354B6E5530D27D7300B400B6 /* XCRemoteSwiftPackageReference "mappls-map-ios-distribution" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/mappls-api/mappls-map-ios-distribution.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 6.1.3;
+				minimumVersion = 7.0.1;
+			};
+		};
+		354B6E5B30D27DAB00B400B6 /* XCRemoteSwiftPackageReference "mappls-geoanalytics-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-geoanalytics-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.2;
+			};
+		};
+		354B6E6130D27E6F00B400B6 /* XCRemoteSwiftPackageReference "mappls-api-core-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-api-core-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.1.6;
+			};
+		};
+		354B6E6430D27E8000B400B6 /* XCRemoteSwiftPackageReference "mappls-api-kit-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-api-kit-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.10;
+			};
+		};
+		354B6E6730D27EA600B400B6 /* XCRemoteSwiftPackageReference "FittedSheets" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/gordontucker/FittedSheets.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.7.1;
+			};
+		};
+		354B6E6A30D27EC100B400B6 /* XCRemoteSwiftPackageReference "mappls-lms-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-lms-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.6;
+			};
+		};
+		354B6E8F30D28A6D00B400B6 /* XCRemoteSwiftPackageReference "mappls-driving-range-plugin-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-driving-range-plugin-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.4;
+			};
+		};
+		354B6EA730D296CA00B400B6 /* XCRemoteSwiftPackageReference "mappls-raster-catalogue-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-raster-catalogue-ios-distribution.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.2;
+			};
+		};
+		35ACC7DC2DF9B2C8006B9710 /* XCRemoteSwiftPackageReference "mappls-map-ios-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mappls-api/mappls-map-ios-distribution.git";
+			requirement = {
+				kind = exactVersion;
+				version = 7.0.1;
 			};
 		};
 		35ACC7DF2DF9B2D2006B9710 /* XCRemoteSwiftPackageReference "mappls-feedback-uikit-ios-distribution" */ = {
@@ -1028,14 +1076,6 @@
 				minimumVersion = 2.0.0;
 			};
 		};
-		35ACC7EB2DF9B377006B9710 /* XCRemoteSwiftPackageReference "mappls-raster-catalogue-ios-distribution" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/mappls-api/mappls-raster-catalogue-ios-distribution.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 2.0.0;
-			};
-		};
 		35ACC7EE2DF9B393006B9710 /* XCRemoteSwiftPackageReference "mappls-geoanalytics-ios-distribution" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/mappls-api/mappls-geoanalytics-ios-distribution.git";
@@ -1044,17 +1084,69 @@
 				minimumVersion = 2.0.0;
 			};
 		};
-		35ACC7F12DF9B3B3006B9710 /* XCRemoteSwiftPackageReference "mappls-drivingrange-plugin-ios-distribution" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/mappls-api/mappls-drivingrange-plugin-ios-distribution.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 2.0.0;
-			};
-		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		354B6E4A30D27CB300B400B6 /* MapplsFeedbackUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E4930D27CB300B400B6 /* XCRemoteSwiftPackageReference "mappls-feedback-ui-kit-ios-distribution" */;
+			productName = MapplsFeedbackUIKit;
+		};
+		354B6E4D30D27CBD00B400B6 /* MapplsFeedbackKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E4C30D27CBD00B400B6 /* XCRemoteSwiftPackageReference "mappls-feedback-kit-ios-distribution" */;
+			productName = MapplsFeedbackKit;
+		};
+		354B6E5030D27CD300B400B6 /* MapplsGeofenceUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E4F30D27CD300B400B6 /* XCRemoteSwiftPackageReference "mappls-geofence-ui-ios-distribution" */;
+			productName = MapplsGeofenceUI;
+		};
+		354B6E5330D27D0500B400B6 /* MapplsUIWidgets */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E5230D27D0500B400B6 /* XCRemoteSwiftPackageReference "mappls-ui-widget-ios-distribution" */;
+			productName = MapplsUIWidgets;
+		};
+		354B6E5630D27D7300B400B6 /* MapplsMap */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E5530D27D7300B400B6 /* XCRemoteSwiftPackageReference "mappls-map-ios-distribution" */;
+			productName = MapplsMap;
+		};
+		354B6E5C30D27DAB00B400B6 /* MapplsGeoanalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E5B30D27DAB00B400B6 /* XCRemoteSwiftPackageReference "mappls-geoanalytics-ios-distribution" */;
+			productName = MapplsGeoanalytics;
+		};
+		354B6E6230D27E6F00B400B6 /* MapplsAPICore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E6130D27E6F00B400B6 /* XCRemoteSwiftPackageReference "mappls-api-core-ios-distribution" */;
+			productName = MapplsAPICore;
+		};
+		354B6E6530D27E8000B400B6 /* MapplsAPIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E6430D27E8000B400B6 /* XCRemoteSwiftPackageReference "mappls-api-kit-ios-distribution" */;
+			productName = MapplsAPIKit;
+		};
+		354B6E6830D27EA600B400B6 /* FittedSheets */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E6730D27EA600B400B6 /* XCRemoteSwiftPackageReference "FittedSheets" */;
+			productName = FittedSheets;
+		};
+		354B6E6B30D27EC100B400B6 /* MapplsLMS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E6A30D27EC100B400B6 /* XCRemoteSwiftPackageReference "mappls-lms-ios-distribution" */;
+			productName = MapplsLMS;
+		};
+		354B6E9030D28A6D00B400B6 /* MapplsDrivingRangePlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6E8F30D28A6D00B400B6 /* XCRemoteSwiftPackageReference "mappls-driving-range-plugin-ios-distribution" */;
+			productName = MapplsDrivingRangePlugin;
+		};
+		354B6EA830D296CA00B400B6 /* MapplsRasterCatalogue */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 354B6EA730D296CA00B400B6 /* XCRemoteSwiftPackageReference "mappls-raster-catalogue-ios-distribution" */;
+			productName = MapplsRasterCatalogue;
+		};
 		35ACC7DD2DF9B2C8006B9710 /* MapplsMap */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 35ACC7DC2DF9B2C8006B9710 /* XCRemoteSwiftPackageReference "mappls-map-ios-distribution" */;
@@ -1080,20 +1172,10 @@
 			package = 35ACC7E82DF9B356006B9710 /* XCRemoteSwiftPackageReference "mappls-geofence-ui-ios-distribution" */;
 			productName = MapplsGeofenceUI;
 		};
-		35ACC7EC2DF9B377006B9710 /* MapplsRasterCatalogue */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 35ACC7EB2DF9B377006B9710 /* XCRemoteSwiftPackageReference "mappls-raster-catalogue-ios-distribution" */;
-			productName = MapplsRasterCatalogue;
-		};
 		35ACC7EF2DF9B393006B9710 /* MapplsGeoanalytics */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 35ACC7EE2DF9B393006B9710 /* XCRemoteSwiftPackageReference "mappls-geoanalytics-ios-distribution" */;
 			productName = MapplsGeoanalytics;
-		};
-		35ACC7F22DF9B3B3006B9710 /* MapplsDrivingRangePlugin */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 35ACC7F12DF9B3B3006B9710 /* XCRemoteSwiftPackageReference "mappls-drivingrange-plugin-ios-distribution" */;
-			productName = MapplsDrivingRangePlugin;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
