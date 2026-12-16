@@ -1,77 +1,32 @@
 # Changes to the MapplsUIWidgets SDK for iOS
 
-## 1.0.10 - 17 Dec, 2024
-
-### Added
-- Added option to set base url for search and reversegeocode
-
-## 1.0.9 - 24 Oct, 2024
-
-### Added
-- Bitcode disabled to support Xcode 16.
+## 2.0.3 - 15 Oct, 2026
 
 ### Changed
-- For PlacePicker set property 'attributions' of 'MapplsAutocompleteFilter' to true by default.
-- In PlacePicker on Autosuggest logic is improved to set name of place.
+- Updated dependencies: `MapplsAPICore` 2.1.6, `MapplsAPIKit` 3.0.10 and `MapplsMap` 7.0.1.
+- The `MapplsAPIKit` dependency now resolves to any compatible 3.x release (3.0.9 or later) instead of an exact version.
+- The minimum iOS deployment target of the SDK remains 13.0.
 
-
-## 1.0.8 - 09 Oct, 2024
-
-### Added
-- Support is added for Landscape mode.
-
-### Fixed
-- Bugs fixed.
-
-## 1.0.7 - 17 Sep, 2024
+## 2.0.2 - 15 Oct, 2026
 
 ### Added
-- In Autosuggest Widget, option to set type of logo is added. A in class of `MapplsAttributionsSettings` whose instance is used to configure Autosuggest Widget.
-
-## 1.0.6 - 08 May, 2024
-
-### Added
-- Option to show building boundry for sselected place.
+- Added a global property `gloabl` (`Bool`, default `false`) in `MapplsAutocompleteFilter` to control the `global` option sent with autosuggest requests.
 
 ### Changed
-- Logic is optimized to show name and address of place.
+- Re-structured the project and consolidated the example app into the `SearchExample` target.
+- Improved memory management across autocomplete and place picker components (added `deinit` cleanup and `[weak self]` usage to avoid retain cycles).
 
-## 1.0.5 - 28 Nov, 2023
-
-### Added
-- Added a provision to change highlighted color of cell.
-
-## 1.0.4 - 11 June, 2023
+## 2.0.1 - 01 Apr, 2026
 
 ### Added
-- Added a `theme` property in init function of `MapplsAutocompleteViewController` its default value is `auto` it expeted values are auto, day, night
-- Added callback for selected favourite item.
+- Added a delegate method to set request options for auto-suggest.
 
+### Removed
+- Removed the `zoom` and `hyperLocal` parameters.
 
-## 1.0.3 - 02 June, 2023
-
-### Added
-- Added functionality to show favourites/custom places in Autosuggest Widget. 
-- Added callback for selected favourite item.
+## 2.0.0 - 06 Jun, 2025
 
 ### Changed
-
-- Callbacks are modified of selected place of autosuggest. One property `resultType` of type `MapplsAutosuggestResultType`is added in delegate function. See documentation for more details.
-
-## 1.0.2 - 02 May, 2023
-
-### Added
-- Added `debounceInterval` property in `MapplsAutocompleteViewController` class. its default value is `0` its value is in milisecond
-- Added `responseLanguage` property in `MapplsAutocompleteFilter` class.
-
-## 1.0.1 - 03 sept, 2022
-
-### Added
-- Added `hyperLocal` property in `MapplsAutocompleteFilter` class.
-
-## 1.0.0 - 12 June, 2022
-
-### Changed
-
-- Initial MAPPLS's release with renaming.
-- One Dependency `MapplsAPICore` is added along with `MapplsAPIKit` and `MapplsMap`.
+- Updated minimum iOS deployment target to 13.0.
+- Revised authentication and authorization mechanisms (Auth 2.0 support).
+- Added method ID restriction.

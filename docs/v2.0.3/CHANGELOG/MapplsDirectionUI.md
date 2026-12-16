@@ -1,3 +1,37 @@
+# Changes to the MapplsDirectionUI SDK for iOS
+## 2.0.1 - 10 Dec, 2026
+
+### Added
+- Added `resetDirectionsUI()` in `MapplsDirectionViewController`.
+- Added `mapplsPinModuleAccessKey` in `MapplsDirectionUIConfiguration` to resolve waypoints supplied as a Mappls Pin.
+- Added `lmsAuthKey` in `MapplsDirectionUIConfiguration` to override the analytics auth key.
+- Added a privacy manifest (`PrivacyInfo.xcprivacy`) declaring location collection and `UserDefaults` access.
+- Added accessibility labels for the map control buttons.
+
+### Changed
+- `restDirectionsUI()` is deprecated, use `resetDirectionsUI()` instead.
+- The request URL is no longer logged in release builds.
+- Base URL settings are now validated and ignored unless they are absolute URLs with a scheme.
+- Minimum deployment target is now declared consistently as iOS 13.0.
+
+### Fixed
+- Fixed network callbacks updating the UI and the map off the main thread.
+- Fixed crashes from unknown location authorization status, missing routes and out-of-range route indexes.
+- Fixed a retain cycle that kept the map view, the route detail controller and route info alive.
+- Fixed toll cost estimation completing before the results arrived on iOS 14 and below.
+- Fixed stale route and route summary responses overwriting newer results.
+- Fixed via points supplied as a Mappls Pin being plotted at the origin.
+- Fixed Mappls Pin lookups never calling back when no coordinates were returned, so waypoint markers were missing.
+- Fixed a failed Mappls Pin lookup hiding every waypoint marker, including those that already had coordinates.
+- Fixed the same Mappls Pin used at more than one waypoint position resolving only for the first.
+- Fixed route report summaries being dropped when one report had no icon.
+- Fixed in-flight route summary requests not being cancelled.
+- Fixed the default map bounds having its south-west and north-east corners swapped.
+
+### Removed
+- Removed the unused CocoaPods podspec; the SDK is distributed with Swift Package Manager.
+- Removed unused duplicate cell classes and dead congestion-delay code.
+
 ## 1.0.10 - 06 Feb, 2025
 
 ### Added
@@ -12,6 +46,14 @@
 - Added provision to change the base url of routing and search apis.
 - direction list ui enchancement
 - added support for manuever image
+
+## 1.0.8 - 27 Dec, 2023
+
+### Added
+- Added dotted polyline for walking profile.
+
+### Fixed
+- Bug fixes.
 
 ## 1.0.8 - 27 Dec, 2023
 
